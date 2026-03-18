@@ -1,0 +1,4 @@
+c:\Users\Lab15-PC01\Desktop\vikingo\obj\Debug\net9.0\vikingo.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\Lab15-PC01\Desktop\vikingo\obj\Debug\net9.0\vikingo.AssemblyInfoInputs.cache
+c:\Users\Lab15-PC01\Desktop\vikingo\obj\Debug\net9.0\vikingo.AssemblyInfo.cs
+c:\Users\Lab15-PC01\Desktop\vikingo\obj\Debug\net9.0\vikingo.csproj.CoreCompileInputs.cache
